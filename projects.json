@@ -1,0 +1,371 @@
+[
+  {
+    "repository": "channel-onboarding",
+    "url": "https://github.com/ethanShen1017/channel-onboarding",
+    "area": "Messaging and reminders",
+    "name_zh": "多平台接入与账号隔离",
+    "description": "Rehearse identity checks, account isolation and sync recovery before a live channel is attached.",
+    "license": "MIT",
+    "head": "70c05772d428ab9b13acba990ade031bd3c3ed20",
+    "tests": 6,
+    "test_command": "python -m unittest discover",
+    "examples": [
+      "python onboarding.py rehearsal.json"
+    ],
+    "files": 8
+  },
+  {
+    "repository": "chat-attachments",
+    "url": "https://github.com/ethanShen1017/chat-attachments",
+    "area": "Messaging and reminders",
+    "name_zh": "语音、附件与表格回传",
+    "description": "Exercise a scoped attachment inbox, simple workbook edits and the callback that returns a result to its source.",
+    "license": "MIT",
+    "head": "276bf5aecf491b4b11cbb0f6d4eb684f3ddee51f",
+    "tests": 8,
+    "test_command": "python -m unittest discover",
+    "examples": [
+      "python demo.py"
+    ],
+    "files": 9
+  },
+  {
+    "repository": "chat-recall",
+    "url": "https://github.com/ethanShen1017/chat-recall",
+    "area": "Messaging and reminders",
+    "name_zh": "群聊归档与双语检索",
+    "description": "Retrieve bilingual history while enforcing room, identity and live membership boundaries.",
+    "license": "MIT",
+    "head": "e05ce4560e871ac6f5f0c6aa18036a5296bbca29",
+    "tests": 19,
+    "test_command": "node --test",
+    "examples": [
+      "node demo.mjs"
+    ],
+    "files": 9
+  },
+  {
+    "repository": "chat-reminders",
+    "url": "https://github.com/ethanShen1017/chat-reminders",
+    "area": "Messaging and reminders",
+    "name_zh": "对话内定时提醒",
+    "description": "Exercise reminder CRUD, revision checks and calendar exceptions within a single authorized conversation.",
+    "license": "MIT",
+    "head": "4d1bff087d329fe4b6864e3fabc0bcc26efb3500",
+    "tests": 5,
+    "test_command": "node --test",
+    "examples": [
+      "node demo.mjs"
+    ],
+    "files": 7
+  },
+  {
+    "repository": "response-escalation",
+    "url": "https://github.com/ethanShen1017/response-escalation",
+    "area": "Messaging and reminders",
+    "name_zh": "紧急消息与电话提醒",
+    "description": "Replay unanswered mentions and emergencies with cancellation, quiet hours and a bounded retry budget.",
+    "license": "MIT",
+    "head": "683a5b8cf5630bf1614fc10a797a1ea5a76c4c68",
+    "tests": 10,
+    "test_command": "python -m unittest discover",
+    "examples": [
+      "python demo.py"
+    ],
+    "files": 7
+  },
+  {
+    "repository": "article-reader",
+    "url": "https://github.com/ethanShen1017/article-reader",
+    "area": "Documents and media",
+    "name_zh": "网页与文档正文整理",
+    "description": "Extract readable content from local documents and report link categories without making network requests.",
+    "license": "MIT",
+    "head": "7ba172db6fe356b002f020cb1165dc631d1acc3f",
+    "tests": 5,
+    "test_command": "python -m unittest discover",
+    "examples": [
+      "python reader.py examples/article.html --json"
+    ],
+    "files": 8
+  },
+  {
+    "repository": "transcript-pipeline",
+    "url": "https://github.com/ethanShen1017/transcript-pipeline",
+    "area": "Documents and media",
+    "name_zh": "语音、播客与视频英文转写",
+    "description": "Resume source transcription and translation independently, including a retry with the original media offline.",
+    "license": "MIT",
+    "head": "40f273e21b0cd34409355950e5aced2528d898d6",
+    "tests": 11,
+    "test_command": "python -m unittest discover -s tests",
+    "examples": [
+      "python examples/make_demo.py",
+      "python pipeline.py examples/jobs.json --out runs/demo",
+      "python pipeline.py examples/jobs.json --out runs/demo"
+    ],
+    "files": 14
+  },
+  {
+    "repository": "document-handoff",
+    "url": "https://github.com/ethanShen1017/document-handoff",
+    "area": "Documents and media",
+    "name_zh": "文档交付与备份回读",
+    "description": "Verify a local folder handoff with a reader index, duplicate-reference counts and a portable archive.",
+    "license": "MIT",
+    "head": "b7a457a8c5cf90badbcce62dfc01397e4d31bbf1",
+    "tests": 8,
+    "test_command": "python -m unittest discover",
+    "examples": [
+      "python handoff.py publish examples runs sample",
+      "python handoff.py verify examples runs sample"
+    ],
+    "files": 12
+  },
+  {
+    "repository": "research-curation",
+    "url": "https://github.com/ethanShen1017/research-curation",
+    "area": "Research and ranking",
+    "name_zh": "研究摘录与证据整理",
+    "description": "Create a review queue for quotes, inferred excerpts and gaps in archived source material.",
+    "license": "MIT",
+    "head": "fce0d4f3a88a47dd0c03eae687ff8700da4f3254",
+    "tests": 14,
+    "test_command": "python -m unittest discover -s tests",
+    "examples": [
+      "python curate.py examples/events.jsonl"
+    ],
+    "files": 9
+  },
+  {
+    "repository": "highlight-replay",
+    "url": "https://github.com/ethanShen1017/highlight-replay",
+    "area": "Research and ranking",
+    "name_zh": "个性化研报高亮回放",
+    "description": "Compare recency and relevance with agreement voting, topic guidance and a time-bounded shadow replay.",
+    "license": "MIT",
+    "head": "3fe61e1048b12b1cbb0b7ffc1979bf00c4fcc155",
+    "tests": 19,
+    "test_command": "python -m unittest discover -s tests",
+    "examples": [
+      "python -m highlight_replay predict examples/trial.json --case s01 --editor e01",
+      "python -m highlight_replay status examples/trial.json --as-of 2030-01-08T12:00:00Z",
+      "python -m highlight_replay compare examples/trial.json"
+    ],
+    "files": 11
+  },
+  {
+    "repository": "feedback-gates",
+    "url": "https://github.com/ethanShen1017/feedback-gates",
+    "area": "Research and ranking",
+    "name_zh": "反馈审核与自适应权重验证",
+    "description": "Check verified feedback and evaluate a bounded candidate before making a promotion decision.",
+    "license": "MIT",
+    "head": "a279c2f7e4bc85c3a25743ba90038ffa460f560c",
+    "tests": 13,
+    "test_command": "python -m unittest discover -s tests",
+    "examples": [
+      "python feedback_gates.py examples/round.json"
+    ],
+    "files": 7
+  },
+  {
+    "repository": "digest-ingest",
+    "url": "https://github.com/ethanShen1017/digest-ingest",
+    "area": "Research and ranking",
+    "name_zh": "信息流采集与分享归因",
+    "description": "Track a feed cursor, distinguish repeated exposures and require evidence before packaging excerpts.",
+    "license": "MIT",
+    "head": "aca03b7a5e8d276c617b19ee805fba75bd8e073c",
+    "tests": 10,
+    "test_command": "python -m unittest discover -s tests",
+    "examples": [
+      "python digest_ingest.py examples/feed.json"
+    ],
+    "files": 7
+  },
+  {
+    "repository": "digest-ranker",
+    "url": "https://github.com/ethanShen1017/digest-ranker",
+    "area": "Research and ranking",
+    "name_zh": "摘要候选排序与上限分析",
+    "description": "Fit delayed pairwise rankings and compare the result with displayed order and an attainable top-k ceiling.",
+    "license": "MIT",
+    "head": "7f327e52e26a42524fbfaac51804b1860dcd4468",
+    "tests": 8,
+    "test_command": "python -m unittest discover",
+    "examples": [
+      "python demo.py"
+    ],
+    "files": 9
+  },
+  {
+    "repository": "shopping-workflows",
+    "url": "https://github.com/ethanShen1017/shopping-workflows",
+    "area": "Shopping and sessions",
+    "name_zh": "购物选品、地址与模拟结账",
+    "description": "Check product variants and delivery quotes, reserve a simulated approval once and reconcile lost receipts.",
+    "license": "MIT",
+    "head": "ba504ffecb67fc8c5a915bf36b0fe7644958d560",
+    "tests": 32,
+    "test_command": "node --test",
+    "examples": [
+      "node examples/compare.mjs",
+      "node examples/demo.mjs"
+    ],
+    "files": 20
+  },
+  {
+    "repository": "session-policy",
+    "url": "https://github.com/ethanShen1017/session-policy",
+    "area": "Shopping and sessions",
+    "name_zh": "隔离登录与凭据权限边界",
+    "description": "Model worker restarts, account checks and owner handoff without retrieving credentials.",
+    "license": "MIT",
+    "head": "ea6ccedcdb5e185f1c5102d1ab9235d308044525",
+    "tests": 12,
+    "test_command": "python -m unittest discover",
+    "examples": [
+      "python demo.py --json"
+    ],
+    "files": 8
+  },
+  {
+    "repository": "session-alerts",
+    "url": "https://github.com/ethanShen1017/session-alerts",
+    "area": "Shopping and sessions",
+    "name_zh": "会话失效与超时报警",
+    "description": "Classify verification, guest and outage incidents with timeout reminders and delivery retry state.",
+    "license": "MIT",
+    "head": "94164c6ca35c76e3aa0484e071b1223e257d3b54",
+    "tests": 16,
+    "test_command": "python -m unittest discover",
+    "examples": [
+      "python demo.py"
+    ],
+    "files": 7
+  },
+  {
+    "repository": "model-ops",
+    "url": "https://github.com/ethanShen1017/model-ops",
+    "area": "Operations",
+    "name_zh": "多模型路由、上下文与余额告警",
+    "description": "Rehearse capability-aware fallback, summary budgets, privacy-safe status checks and missing balance data.",
+    "license": "MIT",
+    "head": "bde034b2f15df124013fea5cbc836e79b6849a12",
+    "tests": 16,
+    "test_command": "python -m unittest discover -s tests",
+    "examples": [
+      "python -m model_ops status examples/snapshot.json",
+      "python -m model_ops status examples/outage.json"
+    ],
+    "files": 11
+  },
+  {
+    "repository": "operations-dashboard",
+    "url": "https://github.com/ethanShen1017/operations-dashboard",
+    "area": "Operations",
+    "name_zh": "多通道运维看板",
+    "description": "Render time-aware channel health and distinguish a stale check from a confirmed outage.",
+    "license": "MIT",
+    "head": "ae6c136a124aa9452424c79a9a4791cf860a3d0e",
+    "tests": 8,
+    "test_command": "python -m unittest discover",
+    "examples": [
+      "python dashboard.py",
+      "python dashboard.py --html preview.html"
+    ],
+    "files": 8
+  },
+  {
+    "repository": "instance-control",
+    "url": "https://github.com/ethanShen1017/instance-control",
+    "area": "Operations",
+    "name_zh": "云实例生命周期管理",
+    "description": "Check scoped lifecycle requests and reconcile ambiguous responses against a simulated instance.",
+    "license": "MIT",
+    "head": "197c1f158f830d1921bd2f781749c5b6aa73f730",
+    "tests": 7,
+    "test_command": "python -m unittest discover",
+    "examples": [
+      "python control.py"
+    ],
+    "files": 7
+  },
+  {
+    "repository": "migration-audit",
+    "url": "https://github.com/ethanShen1017/migration-audit",
+    "area": "Operations",
+    "name_zh": "云服务器迁移与验收",
+    "description": "Compare frozen copies and rehearse two separate cutovers with explicit missing-file and rollback criteria.",
+    "license": "MIT",
+    "head": "2a5ed052956029262c0350a6017d14a77c3d856e",
+    "tests": 7,
+    "test_command": "python -m unittest discover",
+    "examples": [
+      "python demo.py"
+    ],
+    "files": 8
+  },
+  {
+    "repository": "deal-evidence",
+    "url": "https://github.com/ethanShen1017/deal-evidence",
+    "area": "Independent studies",
+    "name_zh": "融资事件与证据核对",
+    "description": "Compare a strict financing-event ledger with an expanded review set and retain uncertainty about reported claims.",
+    "license": "MIT",
+    "head": "42bf9f79397c4fb360f175bc05614c770f5c921c",
+    "tests": 7,
+    "test_command": "python -m unittest discover",
+    "examples": [
+      "python deals.py",
+      "python deals.py --mode expanded"
+    ],
+    "files": 7
+  },
+  {
+    "repository": "hiring-signals",
+    "url": "https://github.com/ethanShen1017/hiring-signals",
+    "area": "Independent studies",
+    "name_zh": "招聘岗位变化与覆盖核查",
+    "description": "Track posting changes while distinguishing a genuine closure from a gap in source coverage.",
+    "license": "MIT",
+    "head": "1d8a95886093686ac96fd04f158d1fb99ed27c49",
+    "tests": 12,
+    "test_command": "python -m unittest discover",
+    "examples": [
+      "python review.py"
+    ],
+    "files": 8
+  },
+  {
+    "repository": "usage-benchmark",
+    "url": "https://github.com/ethanShen1017/usage-benchmark",
+    "area": "Independent studies",
+    "name_zh": "模型用量与开发成本评估",
+    "description": "Compare development workloads only after task acceptance and metering completeness have been checked.",
+    "license": "MIT",
+    "head": "e286bc6255a6406ac57bc10d85a9a2b4d7fe74a2",
+    "tests": 7,
+    "test_command": "python -m unittest discover",
+    "examples": [
+      "python benchmark.py"
+    ],
+    "files": 7
+  },
+  {
+    "repository": "trajectory-prediction",
+    "url": "https://github.com/ethanShen1017/trajectory-prediction",
+    "area": "Independent studies",
+    "name_zh": "二维轨迹预测与三维迁移",
+    "description": "Illustrate displacement priors and residuals in two and three dimensions on a synthetic animation curve.",
+    "license": "MIT",
+    "head": "c4612d3b0969529d50a9409876c3e81ddbf5cbcb",
+    "tests": 7,
+    "test_command": "python -m unittest discover",
+    "examples": [
+      "python motion.py"
+    ],
+    "files": 6
+  }
+]
